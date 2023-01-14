@@ -1,4 +1,4 @@
-Lodestar provides a public API over [DBus](dbus.freedesktop.org) for interfacing with it's various functions.  This can be done using tools like [dbus-send](https://dbus.freedesktop.org/doc/dbus-send.1.html) or language-specific libraries.
+Lodestar provides a public API over [DBus](https://www.freedesktop.org/wiki/Software/dbus/) for interfacing with it's various functions.  This can be done using tools like [dbus-send](https://dbus.freedesktop.org/doc/dbus-send.1.html) or language-specific libraries.
  
 Lodestar can either hose it's own peer at tcp://localhost:44881 to receive connections or connect to the session bus if there is one available.  By default, the daemon will try to connect to the session bus on *nix and host a peer on Windows.  This is user configurable in the settings.json however.
 
