@@ -1,6 +1,6 @@
 Lodestar provides a public API over [DBus](dbus.freedesktop.org) for interfacing with it's various functions.  This can be done using tools like [dbus-send](https://dbus.freedesktop.org/doc/dbus-send.1.html) or language-specific libraries.
  
-*As of right now (this is intended to change in the future) Lodestar hosts it's own Bus daemon at tcp://localhost:44881 to receive connections.*
+Lodestar can either hose it's own peer at tcp://localhost:44881 to receive connections or connect to the session bus if there is one available.  By default, the daemon will try to connect to the session bus on *nix and host a peer on Windows.  This is user configurable in the settings.json however.
 
 ## Objects
 The base path for the exposed objects is /org/mercurius/
